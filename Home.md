@@ -7,4 +7,4 @@ The goal of the project would be to make a website that students (or anyone) cou
 
 8/8/2022: Could not make any contributions this week. I plan on spending a lot of time tomorrow working on the project.
 
-8/12/2022: Added a GitHub action for all of the unit tests. Added issues templates for bug reports and feature requests. Added many comments to the verifiers and the parser.
+8/12/2022: Added a GitHub action for all of the unit tests. Added issues templates for bug reports and feature requests. Added many comments to the verifiers and the parser. Added a discussion forum.
